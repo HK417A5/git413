@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pengcheng Zhang's Tactical Map case study, from FPS collaboration design in Figma to responsive HTML and CSS layout verification.">
+  <title>Tactical Map | Pengcheng Zhang</title>
+  <link rel="stylesheet" href="pj2.css">
+
+</head>
+<body class="ui-ux-page">
+  <a class="button case-skip" href="#main-content">Skip to main content</a>
+  
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-link" href="git413-index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="git413-ui-ux.html" aria-current="page">UI/UX</a>
+      <a class="nav-link" href="games-mods.html">Games / Mods</a>
+    </nav>
+  </header>
+
+  <main class="case-study" id="main-content">
+    
+    <section class="section card case-hero" aria-labelledby="case-title">
+      <div class="case-intro">
+        <div>
+          <p class="case-kicker">UI/UX Design · Web Prototyping</p>
+          <h1 id="case-title">Tactical Map</h1>
+          <p class="case-subtitle">FPS Collaborative Planning Platform</p>
+          <p>Tactical Map is a shared planning workspace for squads in tactical first-person shooters. Players can mark locations, sketch routes, and see when a teammate placed an important marker. A squad can plan before a round and refer back to the same map as the situation changes.</p>
+          <p>I designed the high-fidelity prototype in Figma and built a four-page HTML and CSS prototype to check how the design translated to mobile and desktop layouts.</p>
+          <p class="case-meta">Pengcheng Zhang · GIT 480 Senior Project</p>
+          <a href="https://hk417a5.github.io/Tactical-Map/" class="button">View Web Prototype</a>
+        </div>
+        <figure class="media case-figure">
+          <div class="case-shot case-shot--wide">
+            <img class="media-image" src="images/1.png" alt="Tactical Map capstone presentation showing the map workspace and game selection screens." loading="lazy">
+          </div>
+          <figcaption>Tactical Map project overview</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    
+    <nav class="card case-index" aria-labelledby="case-index-title">
+      <h2 id="case-index-title">On this page</h2>
+      <ul>
+        <li><a href="#challenge">The Challenge</a></li>
+        <li><a href="#design">UX Design</a></li>
+        <li><a href="#verification">Web Verification</a></li>
+        <li><a href="#outcome">Outcome</a></li>
+      </ul>
+    </nav>
+
+    <div class="case-content">
+      <!-- UX 案例的背景、问题和设计过程。 -->
+      <section class="section" id="challenge" aria-labelledby="challenge-title">
+        <h2 id="challenge-title">The Challenge</h2>
+        <p>In tactical FPS games such as Rainbow Six Siege and Escape from Tarkov, players rely on voice callouts to share enemy positions and other time-sensitive information. Ambiguous descriptions can lead teammates to interpret the same callout differently. As a match progresses, positions and other details can quickly become outdated.</p>
+        <p>A callout like “near the stairs” can refer to several places on the same map. A teammate who was busy or eliminated may also miss the callout entirely. Even when a location is clear, an enemy sighting from two minutes ago may no longer help the squad make a decision.</p>
+        <p>I drew on my experience playing tactical FPS games to focus on two questions: where did the event happen, and how recent is the information? The map needed to answer both at a glance while leaving room for players to share longer-term plans.</p>
+      </section>
+
+      <section class="section" id="design" aria-labelledby="design-title">
+        <h2 id="design-title">UX Design</h2>
+        <p>I designed the flow around three tasks: choose a game, set up a room, and open a shared map. In the map workspace, players can place an icon to record a location or use the freehand tool to sketch a route. A preset keeps the relevant tools and icons together so players can reuse a setup for the same game.</p>
+        <p>Different kinds of information need different lifespans. An enemy sighting can become stale quickly, while a planned regroup point may stay relevant for the whole round. I paired standard markers with a timeline and gave important locations a separate Key Mark that stays visible alongside its timer.</p>
+        <figure class="media case-figure">
+          <div class="case-shot case-shot--wide">
+            <img class="media-image" src="images/2.png" alt="Three desktop mockups of the Tactical Map Figma prototype." loading="lazy">
+          </div>
+          <figcaption>Desktop layouts for game selection, the map workspace, and tool configuration</figcaption>
+        </figure>
+
+        <!-- Behance 上的 GIT 480 项目展示。 -->
+        <h3>GIT 480 Project on Behance</h3>
+        <p>Explore the Tactical Map capstone presentation on Behance for a closer look at the prototype screens and how players use the map tools.</p>
+        <p><a class="button" href="https://www.behance.net/gallery/251870675/GIT480/modules/1464317331">View Tactical Map on Behance</a></p>
+
+        <h3>How the Map Handles Callouts</h3>
+        <div class="case-features">
+          <section class="card case-feature">
+            <div>
+              <h3>Marker Colors</h3>
+              <p>Choose a color from the palette or press Ctrl plus a number key, then select a marker icon. Teammates can use different colors to make their annotations easier to distinguish. The icon still indicates what the marker represents, and the default icons are black and white.</p>
+            </div>
+            <figure class="media case-figure">
+              <div class="case-shot case-shot--detail">
+                <img class="media-image" src="images/3.png" alt="Color swatches and marker icons above a map with a colored marker." loading="lazy">
+              </div>
+              <figcaption>Marker color controls</figcaption>
+            </figure>
+          </section>
+          <section class="card case-feature">
+            <div>
+              <h3>Key Mark</h3>
+              <p>Place a Key Mark to highlight a location that needs to stay visible, such as a regroup point. Its timer starts when the player places it, so teammates can see how long it has been on the map. Both the mark and timer remain visible when older standard markers are filtered out.</p>
+            </div>
+            <figure class="media case-figure">
+              <div class="case-shot case-shot--detail">
+                <img class="media-image" src="images/4.png" alt="Map close-ups showing how a Key Mark stays visible as other information ages." loading="lazy">
+              </div>
+              <figcaption>Key Mark and its timer</figcaption>
+            </figure>
+          </section>
+          <section class="card case-feature">
+            <div>
+              <h3>Timeline</h3>
+              <p>The timeline sits below the map by default. A player can move the cutoff to the five-minute point in a match to filter out earlier standard markers and focus on newer reports. Players can adjust the timeline’s length and position to fit their workspace.</p>
+            </div>
+            <figure class="media case-figure">
+              <div class="case-shot case-shot--detail">
+                <img class="media-image" src="images/5.png" alt="Map snapshots showing visible markers at different timeline positions." loading="lazy">
+              </div>
+              <figcaption>Filtering older markers with the timeline</figcaption>
+            </figure>
+          </section>
+        </div>
+
+        <!-- 原型测试中的使用场景与后续调整。 -->
+        <h3>What I Learned from Playtesting</h3>
+        <p>In Rainbow Six Siege, players used the map mainly before a round or after being eliminated. In Escape from Tarkov and Gray Zone Warfare, players found that map markers helped them communicate positions and identify targets during play. Players also valued the Key Mark timer for judging how recent a callout was.</p>
+        <p>I used this feedback to refine the timeline and add options for reviewing and sharing what happened in a session. The revised design included history downloads, invite-only rooms, vehicle icons, and tooltips that explain map controls.</p>
+      </section>
+
+      <!-- 开发案例的目标、实现，以及四个页面的移动端与桌面端图稿。 -->
+      <section class="section" id="verification" aria-labelledby="verification-title">
+        <h2 id="verification-title">Web Verification</h2>
+        <p>I translated the Figma design into an HTML and CSS prototype to verify the visual hierarchy, navigation, and page structure in a browser.</p>
+        <p>I started by identifying the parts that needed to carry across from Figma: the main navigation, the order of room settings, and the relationship between the map and its tools. I built the pages with reusable sections and adjusted spacing and layout so the same tasks could be followed at desktop and mobile widths.</p>
+        <ul>
+          <li><strong>Home</strong> introduces game selection and available rooms.</li>
+          <li><strong>Room Creation</strong> groups session settings and player configuration before entering the map.</li>
+          <li><strong>Tactical Map</strong> gives the map the most workspace and keeps marker and drawing tools within reach.</li>
+          <li><strong>Tool Preset</strong> gives players a place to organize the tools and icons they want to reuse.</li>
+        </ul>
+        <p>Basic links connect the four pages so visitors can follow the planned user flow in a browser. The web prototype verifies layout and navigation. The Figma prototype demonstrates interaction concepts such as the Key Mark timer and timeline filtering.</p>
+
+        <h3>Mobile Layouts</h3>
+        <div class="case-gallery case-gallery--mobile">
+          <figure class="media case-figure">
+            <div class="case-shot case-shot--phone">
+              <img class="media-image" src="images/6.png" alt="Mobile Home screen with a game selector and room list." loading="lazy">
+            </div>
+            <figcaption>Home · Mobile</figcaption>
+          </figure>
+          <figure class="media case-figure">
+            <div class="case-shot case-shot--phone">
+              <img class="media-image" src="images/7.png" alt="Mobile Room Creation screen with session and player settings." loading="lazy">
+            </div>
+            <figcaption>Room Creation · Mobile</figcaption>
+          </figure>
+          <figure class="media case-figure">
+            <div class="case-shot case-shot--phone">
+              <img class="media-image" src="images/8.png" alt="Mobile map workspace with marker and drawing controls." loading="lazy">
+            </div>
+            <figcaption>Tactical Map · Mobile</figcaption>
+          </figure>
+          <figure class="media case-figure">
+            <div class="case-shot case-shot--phone">
+              <img class="media-image" src="images/9.png" alt="Mobile preset editor with configurable tools and icon selections." loading="lazy">
+            </div>
+            <figcaption>Tool Preset · Mobile</figcaption>
+          </figure>
+        </div>
+
+        <h3>Desktop Layouts</h3>
+        <div class="case-gallery">
+          <figure class="media case-figure">
+            <div class="case-shot case-shot--wide">
+              <img class="media-image" src="images/10.png" alt="Desktop Home layout with game selection, navigation, and room cards." loading="lazy">
+            </div>
+            <figcaption>Home · Desktop</figcaption>
+          </figure>
+          <figure class="media case-figure">
+            <div class="case-shot case-shot--wide">
+              <img class="media-image" src="images/11.png" alt="Desktop Tool Preset layout with tool configuration controls." loading="lazy">
+            </div>
+            <figcaption>Tool Preset · Desktop</figcaption>
+          </figure>
+          <figure class="media case-figure">
+            <div class="case-shot case-shot--wide">
+              <img class="media-image" src="images/12.png" alt="Desktop Room Creation layout showing session settings and player management." loading="lazy">
+            </div>
+            <figcaption>Room Creation · Desktop</figcaption>
+          </figure>
+          <figure class="media case-figure">
+            <div class="case-shot case-shot--wide">
+              <img class="media-image" src="images/13.png" alt="Desktop map workspace with side panels and a map tool palette." loading="lazy">
+            </div>
+            <figcaption>Tactical Map · Desktop</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 汇总 Figma 原型与网页布局验证的成果。 -->
+      <section class="section" id="outcome" aria-labelledby="outcome-title">
+        <h2 id="outcome-title">Outcome</h2>
+        <p>The project resulted in a high-fidelity interaction prototype and a published web layout prototype. In Figma, the Key Mark and timeline show how a squad can keep a regroup point visible while clearing older sightings. In the browser, the four linked pages show how players would move from selecting a game to setting up and using the map.</p>
+        <p>My main takeaway was that when players consult a map matters as much as what they can do on it. The same workspace needs to support a quick glance during a match and a longer planning session between rounds.</p>
+        <a href="https://hk417a5.github.io/Tactical-Map/" class="button">Open Tactical Map on GitHub Pages</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Pengcheng Zhang. Black Cat Studio.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

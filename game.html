@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A Stellaris mod that adds ship section options and redesigns weapon balance for more varied fleet building.">
+  <title>Stellaris Mod: More Ship Sections | Pengcheng Zhang</title>
+  <link rel="stylesheet" href="pj2.css">
+</head>
+<body class="game-page">
+  <a class="button case-skip" href="#main-content">Skip to main content</a>
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-link" href="git413-index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="git413-ui-ux.html">UI/UX</a>
+      <a class="nav-link" href="game.html" aria-current="page">Games / Mods</a>
+    </nav>
+  </header>
+
+  <main class="case-study" id="main-content">
+    <section class="section card case-hero" aria-labelledby="project-title">
+      <div class="case-intro">
+        <div>
+          <p class="case-kicker">Game Systems Design · Stellaris Mod</p>
+          <h1 id="project-title">Stellaris Mod: More Ship Sections</h1>
+          <p class="case-subtitle">More fleet options through a redesigned balance system</p>
+          <p>This Stellaris mod adds more ship section options and expands fleet customization. Players have long asked for more ship types and greater freedom in ship design, but official plans for these features were set aside for various reasons. As ship designs in the base game became more uniform, this mod brought variety back to fleet building and made gameplay more engaging and challenging.</p>
+          <p class="case-meta">Pengcheng Zhang · Game Mod Design</p>
+        </div>
+        <figure class="media case-figure">
+          <div class="case-shot case-shot--wide">
+            <img class="media-image" src="images/mod.png" alt="Preview of the Stellaris mod and its expanded ship section options" loading="lazy">
+          </div>
+          <figcaption>Expanded ship section options for Stellaris</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <nav class="card case-index" aria-labelledby="contents-title">
+      <h2 id="contents-title">On this page</h2>
+      <ul>
+        <li><a href="#challenge">The Challenge</a></li>
+        <li><a href="#design-rationale">Why I Made These Changes</a></li>
+        <li><a href="#ship-sections">Ship Sections</a></li>
+        <li><a href="#outcome">Design Goal</a></li>
+      </ul>
+    </nav>
+
+    <div class="case-content">
+      <section class="section" id="challenge" aria-labelledby="challenge-title">
+        <h2 id="challenge-title">The Challenge</h2>
+        <p>The base game limits how freely players can design ships because balancing ship values for both PvE and PvP is difficult. I faced the same challenge while developing this mod.</p>
+        <p>Grouping ships by real-world naval classes can make the game more immersive, but it can also create serious balance problems. The U.S. Navy’s Alaska-class large cruiser is one example. If I gave cruisers an L slot to represent the Alaska class, those ships could become so powerful that players would be less likely to choose battleships.</p>
+        <p>I tried using upkeep costs to limit this effect, but the results were not effective. After extensive testing, I decided to make a large-scale redesign of the original weapon system so the new ship options could fit within a more balanced framework.</p>
+      </section>
+
+      <section class="section" id="design-rationale" aria-labelledby="design-rationale-title">
+        <h2 id="design-rationale-title">Why I Made These Changes</h2>
+        <p>Once battleships become available, fleets often shift toward battleship-only builds. The inexpensive T34 battleship is especially appealing, while mixed fleets and traditional carriers have less defined roles. I wanted each ship class to have a clearer purpose, so fleet success would depend more on composition and less on using one efficient design.</p>
+        <p>The L-slot cruiser is intended as an alternative to the T34 battleship, with meaningful trade-offs. I kept the ship’s total power budget unchanged, so equipping a large weapon leaves less room for engines and defensive components. This makes the cruiser slower and more vulnerable. The existing S6 bow provides many S and M slots to threaten evasive corvettes, while the L slot targets larger ships. In the S6 + L1 configuration, the cruiser also gives up its stern section and energy shields.</p>
+        <p>Destroyers provide a direct response to carrier-focused battleship fleets. The new 4P configuration, combined with an existing 4P section, allows an 8P anti-air destroyer. This gives fleets a way to defend against strike craft and limits reliance on battleship carrier sections.</p>
+        <p>I also expanded the role of guided weapons, carriers, and anti-air systems together. Guided weapons on corvettes, destroyers, and cruisers can pressure battleship-heavy fleets; carriers create another threat that anti-air ships can answer. These interactions make scouting technology more valuable, since players need to understand the opposing fleet before choosing their own design.</p>
+      </section>
+
+      <section class="section" id="ship-sections" aria-labelledby="sections-title">
+        <h2 id="sections-title">New Ship Sections</h2>
+        <p>The mod adds new sections for four ship classes. The added options give players more ways to shape a fleet while keeping balance and gameplay challenge in mind.</p>
+        <div class="resources">
+          <section class="card" aria-labelledby="corvette-title">
+            <h3 id="corvette-title">Corvette</h3>
+            <h4>Core Sections</h4>
+            <ul>
+              <li>Gunship Core (S3M1)</li>
+              <li>Barrage Core (P2G1)</li>
+              <li>Anti-Air Core (P4M1)</li>
+            </ul>
+          </section>
+
+          <section class="card" aria-labelledby="destroyer-title">
+            <h3 id="destroyer-title">Destroyer</h3>
+            <h4>Bow Sections</h4>
+            <ul>
+              <li>Light Carrier Bow (H1)</li>
+              <li>Barrage Bow (G2)</li>
+              <li>Anti-Air Bow (M2 P4)</li>
+            </ul>
+          </section>
+
+          <section class="card" aria-labelledby="cruiser-title">
+            <h3 id="cruiser-title">Cruiser</h3>
+            <h4>Bow Sections</h4>
+            <ul>
+              <li>Light Carrier Bow (H2)</li>
+              <li>Barrage Bow (S6)</li>
+            </ul>
+            <h4>Core Sections</h4>
+            <ul>
+              <li>Missile Core (G3)</li>
+              <li>Large Cruiser Core (L1)</li>
+            </ul>
+            <h4>Stern Sections</h4>
+            <ul>
+              <li>Missile Stern (G2)</li>
+            </ul>
+          </section>
+
+          <section class="card" aria-labelledby="battleship-title">
+            <h3 id="battleship-title">Battleship</h3>
+            <h4>Bow Sections</h4>
+            <ul>
+              <li>Carrier Bow (H4)</li>
+              <li>Missile Bow (G4)</li>
+            </ul>
+            <h4>Core Sections</h4>
+            <ul>
+              <li>Super Battleship Core (XL1L1)</li>
+              <li>Carrier Core (H4)</li>
+              <li>Barrage Core (G6)</li>
+            </ul>
+            <h4>Stern Sections</h4>
+            <ul>
+              <li>Missile Stern (G2)</li>
+              <li>Carrier Stern (H4)</li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+      <section class="section" id="outcome" aria-labelledby="outcome-title">
+        <h2 id="outcome-title">Design Goal</h2>
+        <p>The new ship sections give players more options when building a fleet, while weapon balance changes help keep those options in check. My current goal is to make ship designs more varied, improve the player experience, and preserve the game’s challenge.</p>
+        <p>In the current meta, fleets often become battleship-only once players unlock battleships. Mixed strike fleets inspired by real naval formations have an awkward role in the game, and the base game does not offer a traditional aircraft carrier. Ultimately, I want to reduce reliance on a single ship class and shift combat from a numbers race toward a rock-paper-scissors style of strategic matchups.</p>
+        <p>The mod still has many issues, so I do not plan to publish it on the Steam Workshop. If you are interested, you can visit my GitHub below.</p>
+        <p><a class="button" href="https://github.com/HK417A5" target="_blank" rel="noopener noreferrer">View my GitHub</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Pengcheng Zhang. Black Cat Studio.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
